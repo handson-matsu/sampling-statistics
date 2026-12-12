@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="標本抽出を繰り返し、中心極限定理・区間推定・仮説検定を学ぶ統計シミュレーション。">
+  <title>標本平均から学ぶ統計学</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./statistics.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="eyebrow">統計シミュレーション</p>
+      <h1>標本平均から学ぶ統計学</h1>
+      <p>母集団から標本を取り出し、標本平均のばらつきから何が分かるかを確かめます。</p>
+    </div>
+  </header>
+  <nav class="navigation" aria-label="学習モード">
+    <div class="wrap tabs" role="tablist" aria-label="学習モード">
+      <button id="tab-clt" role="tab" aria-controls="lesson" data-mode="clt">中心極限定理</button>
+      <button id="tab-quiz" role="tab" aria-controls="lesson" data-mode="quiz">母集団クイズ</button>
+      <button id="tab-interval" role="tab" aria-controls="lesson" data-mode="interval">区間推定</button>
+      <button id="tab-test" role="tab" aria-controls="lesson" data-mode="test">仮説検定</button>
+    </div>
+  </nav>
+  <main class="wrap" id="lesson" role="tabpanel"></main>
+</body>
+</html>
